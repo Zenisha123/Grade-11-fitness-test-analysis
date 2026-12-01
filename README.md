@@ -27,7 +27,7 @@ An analysis of anonymized fitness test results for 52 Grade 11 students across 4
 ## 2. Hand-Eye Coordination vs. Reflexes
 ![Coordination and Reflexes](graph2_coordination_reflexes.png)
 
-* **Finding:** Alternate-Hand Wall Toss scores and Ruler Drop reaction distances show almost no link ($r \approx 0$). Catching coordination and simple finger reaction speed work independently.
+* **Finding:** Alternate-Hand Wall Toss scores and Ruler Drop reaction distances show almost no link. Catching coordination and simple finger reaction speed work independently.
 
 ---
 
